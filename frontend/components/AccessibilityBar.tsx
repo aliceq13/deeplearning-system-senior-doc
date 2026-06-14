@@ -11,14 +11,14 @@ export function AccessibilityBar() {
         <button
           onClick={toggleFontScale}
           aria-pressed={fontScale === "large"}
-          className="min-h-touch rounded-lg border border-border bg-surface px-3 text-base font-bold text-navy hover:bg-shinhan-50 focus-visible:outline-none"
+          className="min-h-touch rounded-lg border border-border bg-surface px-3 text-base font-bold text-navy hover:bg-softblue-50 focus-visible:outline-none"
         >
           {fontScale === "large" ? "가 글씨 보통" : "가 글씨 크게"}
         </button>
         <button
           onClick={toggleContrast}
           aria-pressed={contrast === "high"}
-          className="min-h-touch rounded-lg border border-border bg-surface px-3 text-base font-bold text-navy hover:bg-shinhan-50 focus-visible:outline-none"
+          className="min-h-touch rounded-lg border border-border bg-surface px-3 text-base font-bold text-navy hover:bg-softblue-50 focus-visible:outline-none"
         >
           {contrast === "high" ? "고대비 끄기" : "고대비"}
         </button>

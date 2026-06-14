@@ -6,8 +6,8 @@ import { BankHeader } from "@/components/BankHeader";
 import { BankFooter } from "@/components/BankFooter";
 
 export const metadata: Metadata = {
-  title: "신한 시니어뱅킹 · 손글씨 서류검사",
-  description: "시니어 친화 손글씨 금융 서식 자동 검증 — 신한 스타일 데모",
+  title: "시니어뱅킹 · 손글씨 서류검사",
+  description: "시니어 친화 손글씨 금융 서식 자동 검증 — 은행 스타일 데모",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

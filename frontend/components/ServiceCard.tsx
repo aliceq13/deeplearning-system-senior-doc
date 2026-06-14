@@ -18,12 +18,12 @@ export function ServiceCard({
     <Link
       href={href}
       className={`surface-card group flex flex-col rounded-card border p-6 shadow-card transition-shadow hover:shadow-cardlg focus-visible:outline-none ${
-        highlight ? "border-brand bg-shinhan-50" : "border-border bg-surface"
+        highlight ? "border-brand bg-softblue-50" : "border-border bg-surface"
       }`}
     >
       <div
         className={`grid h-12 w-12 place-items-center rounded-xl text-2xl ${
-          highlight ? "bg-brand text-white" : "bg-shinhan-100 text-brand"
+          highlight ? "bg-brand text-white" : "bg-softblue-100 text-brand"
         }`}
         aria-hidden
       >

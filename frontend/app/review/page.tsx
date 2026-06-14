@@ -56,7 +56,7 @@ export default function ReviewPage() {
 
       {/* 빈 상태: 큰 드롭존 카드 */}
       {!result && !loading && !error && (
-        <div className="surface-card rounded-card border-2 border-dashed border-brand/40 bg-shinhan-50 p-10 text-center md:p-16">
+        <div className="surface-card rounded-card border-2 border-dashed border-brand/40 bg-softblue-50 p-10 text-center md:p-16">
           <div className="mx-auto grid h-20 w-20 place-items-center rounded-2xl bg-surface text-4xl shadow-card" aria-hidden>
             📄
           </div>
@@ -66,7 +66,7 @@ export default function ReviewPage() {
             <UploadBtn label="서류 사진 올리기" />
             <button
               onClick={loadSample}
-              className="inline-flex min-h-btn items-center justify-center rounded-cta border-2 border-brand bg-surface px-8 text-xl font-bold text-brand hover:bg-shinhan-100 focus-visible:outline-none"
+              className="inline-flex min-h-btn items-center justify-center rounded-cta border-2 border-brand bg-surface px-8 text-xl font-bold text-brand hover:bg-softblue-100 focus-visible:outline-none"
             >
               샘플로 보기
             </button>
@@ -78,7 +78,7 @@ export default function ReviewPage() {
       {/* 처리 중 */}
       {loading && (
         <div className="rounded-card border border-border bg-surface p-12 text-center shadow-card">
-          <div className="mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-4 border-shinhan-100 border-t-brand" aria-hidden />
+          <div className="mx-auto mb-4 h-12 w-12 animate-spin rounded-full border-4 border-softblue-100 border-t-brand" aria-hidden />
           <p className="text-2xl font-bold text-navy">AI가 분석하고 있어요…</p>
           <p className="mt-2 text-lg text-muted">손글씨 탐지 → 글자 인식 → 빠진 칸·오류 검사</p>
         </div>

@@ -13,9 +13,9 @@ export function BankFooter() {
           <div>
             <div className="flex items-center gap-2">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-brand text-base font-extrabold text-white">
-                신
+                시
               </span>
-              <span className="text-lg font-extrabold">신한 시니어뱅킹</span>
+              <span className="text-lg font-extrabold">시니어뱅킹</span>
             </div>
             <p className="mt-3 text-base leading-relaxed text-white/70">
               손글씨로 적은 금융 서류를
@@ -43,7 +43,7 @@ export function BankFooter() {
             고객센터 <b className="tnum text-lg text-white">1599-0000</b>{" "}
             <span className="text-white/50">평일 09:00~18:00</span>
           </div>
-          <div>딥러닝시스템 10조 · 본 화면은 학습용 데모이며 실제 신한은행과 무관합니다.</div>
+          <div>딥러닝시스템 10조 · 본 화면은 학습용 데모이며 실제 특정 은행과 무관합니다.</div>
         </div>
       </div>
     </footer>

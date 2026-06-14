@@ -1,15 +1,15 @@
 import type { Config } from "tailwindcss";
 
-// 토큰은 senior-finance-frontend 스킬 §1과 1:1 동기화. 신한은행 스타일 × 시니어 접근성.
+// 토큰은 senior-finance-frontend 스킬 §1과 1:1 동기화. 은행 스타일 × 시니어 접근성.
 // 하드코딩 색 금지 — 여기서만 정의.
 const config: Config = {
   content: ["./app/**/*.{ts,tsx}", "./components/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        // Shinhan Blue (공식 #0046FF) = 브랜드
+        // 브랜드 블루 (공식 #0046FF) = 브랜드
         brand: { DEFAULT: "#0046FF", hover: "#0039CC", 500: "#2D6BFF" },
-        shinhan: { 50: "#F2F6FF", 100: "#E5EDFF" },
+        softblue: { 50: "#F2F6FF", 100: "#E5EDFF" },
         navy: "#1A1F36",
         ink: "#1A1A1A",
         muted: "#475467",

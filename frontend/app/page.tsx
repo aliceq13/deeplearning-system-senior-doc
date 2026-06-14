@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <div className="space-y-14">
       {/* 히어로 */}
-      <section className="overflow-hidden rounded-card bg-shinhan-50">
+      <section className="overflow-hidden rounded-card bg-softblue-50">
         <div className="grid items-center gap-8 px-6 py-12 md:grid-cols-2 md:px-12 md:py-16">
           <div>
             <span className="inline-flex items-center gap-2 rounded-full bg-brand/10 px-4 py-1.5 text-base font-bold text-brand">
@@ -30,7 +30,7 @@ export default function Home() {
               </Link>
               <Link
                 href="/review"
-                className="inline-flex min-h-btn items-center justify-center rounded-cta border-2 border-brand bg-surface px-8 text-xl font-bold text-brand hover:bg-shinhan-100 focus-visible:outline-none"
+                className="inline-flex min-h-btn items-center justify-center rounded-cta border-2 border-brand bg-surface px-8 text-xl font-bold text-brand hover:bg-softblue-100 focus-visible:outline-none"
               >
                 예시 먼저 보기
               </Link>

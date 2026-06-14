@@ -52,7 +52,7 @@ export function IssuePanel({
             <button
               onClick={() => speak(summaryText)}
               aria-label="검사 결과 전체를 음성으로 듣기"
-              className="inline-flex min-h-touch shrink-0 items-center gap-2 rounded-btn border border-border bg-surface px-4 text-lg font-bold text-navy hover:bg-shinhan-50 focus-visible:outline-none"
+              className="inline-flex min-h-touch shrink-0 items-center gap-2 rounded-btn border border-border bg-surface px-4 text-lg font-bold text-navy hover:bg-softblue-50 focus-visible:outline-none"
             >
               🔊 전체 듣기
             </button>
