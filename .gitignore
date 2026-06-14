@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Model weights & caches (do not commit — large)
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.onnx
+.hfcache/
+hf_cache/
+.cache/
+
+# Generated training outputs / datasets
+runs/
+runs_trocr/
+trocr_data/
+datasets/
+*.log
+
+# AI-Hub dataset (not redistributable)
+025.OCR*/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store

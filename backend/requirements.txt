@@ -1,0 +1,6 @@
+# demo 모드(GPU 불필요)
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+python-multipart>=0.0.9
+# real 모드 추가(GPU): ultralytics, torch, transformers, openai (각 stage 러너에서 사용)
